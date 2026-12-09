@@ -1,0 +1,404 @@
+{
+  "results": {
+    "model": {
+      "name": "Gradient boosting + last-year features (this app)",
+      "mae": 1608,
+      "rmse": 3424,
+      "r2": 0.9761,
+      "wmae": 1624
+    },
+    "seasonal_naive": {
+      "name": "Baseline: same week last year",
+      "mae": 1786,
+      "rmse": 3803,
+      "r2": 0.9705,
+      "wmae": 1792
+    },
+    "store_dept_mean": {
+      "name": "Baseline: store-department average",
+      "mae": 2681,
+      "rmse": 5355,
+      "r2": 0.9415,
+      "wmae": 2721
+    },
+    "original_features": {
+      "name": "Boosting with the notebook's features",
+      "mae": 2343,
+      "rmse": 4354,
+      "r2": 0.9613,
+      "wmae": 2365
+    },
+    "linear": {
+      "name": "Linear regression (same time split)",
+      "mae": 14353,
+      "rmse": 21100,
+      "r2": 0.0916,
+      "wmae": 14481
+    }
+  },
+  "importance": [
+    {
+      "feature": "ref",
+      "value": 10015.2
+    },
+    {
+      "feature": "sd_median",
+      "value": 2595.4
+    },
+    {
+      "feature": "lag52s",
+      "value": 1269.1
+    },
+    {
+      "feature": "sd_mean",
+      "value": 390.3
+    },
+    {
+      "feature": "lag53",
+      "value": 334.6
+    },
+    {
+      "feature": "dept_week_factor",
+      "value": 198.6
+    },
+    {
+      "feature": "recent_level",
+      "value": 168.3
+    },
+    {
+      "feature": "Dept",
+      "value": 143.6
+    },
+    {
+      "feature": "lag52",
+      "value": 70.4
+    },
+    {
+      "feature": "lag51",
+      "value": 53.9
+    },
+    {
+      "feature": "Store",
+      "value": 45.0
+    },
+    {
+      "feature": "Size",
+      "value": 31.1
+    }
+  ],
+  "by_store_type": {
+    "A": {
+      "mae": 1878,
+      "rmse": 3809,
+      "r2": 0.9787,
+      "wmae": 1895
+    },
+    "B": {
+      "mae": 1464,
+      "rmse": 3125,
+      "r2": 0.9611,
+      "wmae": 1479
+    },
+    "C": {
+      "mae": 811,
+      "rmse": 2307,
+      "r2": 0.9802,
+      "wmae": 825
+    }
+  },
+  "holiday_weeks": {
+    "model": {
+      "mae": 1712,
+      "rmse": 3703,
+      "r2": 0.9759,
+      "wmae": 1712
+    },
+    "seasonal_naive": {
+      "mae": 1825,
+      "rmse": 3719,
+      "r2": 0.9757,
+      "wmae": 1825
+    }
+  },
+  "original_notebook": {
+    "linear_random_split": {
+      "mae": 14523,
+      "r2": 0.0904
+    },
+    "xgboost_time_split": {
+      "mae": 2703,
+      "r2": 0.9549
+    }
+  },
+  "periods": {
+    "history": [
+      "2010-02-05",
+      "2012-10-26"
+    ],
+    "backtest": [
+      "2012-01-06",
+      "2012-10-26"
+    ],
+    "forecast": [
+      "2012-11-02",
+      "2013-07-26"
+    ]
+  },
+  "stores": [
+    {
+      "Store": 1,
+      "Type": "A",
+      "Size": 151315
+    },
+    {
+      "Store": 2,
+      "Type": "A",
+      "Size": 202307
+    },
+    {
+      "Store": 3,
+      "Type": "B",
+      "Size": 37392
+    },
+    {
+      "Store": 4,
+      "Type": "A",
+      "Size": 205863
+    },
+    {
+      "Store": 5,
+      "Type": "B",
+      "Size": 34875
+    },
+    {
+      "Store": 6,
+      "Type": "A",
+      "Size": 202505
+    },
+    {
+      "Store": 7,
+      "Type": "B",
+      "Size": 70713
+    },
+    {
+      "Store": 8,
+      "Type": "A",
+      "Size": 155078
+    },
+    {
+      "Store": 9,
+      "Type": "B",
+      "Size": 125833
+    },
+    {
+      "Store": 10,
+      "Type": "B",
+      "Size": 126512
+    },
+    {
+      "Store": 11,
+      "Type": "A",
+      "Size": 207499
+    },
+    {
+      "Store": 12,
+      "Type": "B",
+      "Size": 112238
+    },
+    {
+      "Store": 13,
+      "Type": "A",
+      "Size": 219622
+    },
+    {
+      "Store": 14,
+      "Type": "A",
+      "Size": 200898
+    },
+    {
+      "Store": 15,
+      "Type": "B",
+      "Size": 123737
+    },
+    {
+      "Store": 16,
+      "Type": "B",
+      "Size": 57197
+    },
+    {
+      "Store": 17,
+      "Type": "B",
+      "Size": 93188
+    },
+    {
+      "Store": 18,
+      "Type": "B",
+      "Size": 120653
+    },
+    {
+      "Store": 19,
+      "Type": "A",
+      "Size": 203819
+    },
+    {
+      "Store": 20,
+      "Type": "A",
+      "Size": 203742
+    },
+    {
+      "Store": 21,
+      "Type": "B",
+      "Size": 140167
+    },
+    {
+      "Store": 22,
+      "Type": "B",
+      "Size": 119557
+    },
+    {
+      "Store": 23,
+      "Type": "B",
+      "Size": 114533
+    },
+    {
+      "Store": 24,
+      "Type": "A",
+      "Size": 203819
+    },
+    {
+      "Store": 25,
+      "Type": "B",
+      "Size": 128107
+    },
+    {
+      "Store": 26,
+      "Type": "A",
+      "Size": 152513
+    },
+    {
+      "Store": 27,
+      "Type": "A",
+      "Size": 204184
+    },
+    {
+      "Store": 28,
+      "Type": "A",
+      "Size": 206302
+    },
+    {
+      "Store": 29,
+      "Type": "B",
+      "Size": 93638
+    },
+    {
+      "Store": 30,
+      "Type": "C",
+      "Size": 42988
+    },
+    {
+      "Store": 31,
+      "Type": "A",
+      "Size": 203750
+    },
+    {
+      "Store": 32,
+      "Type": "A",
+      "Size": 203007
+    },
+    {
+      "Store": 33,
+      "Type": "A",
+      "Size": 39690
+    },
+    {
+      "Store": 34,
+      "Type": "A",
+      "Size": 158114
+    },
+    {
+      "Store": 35,
+      "Type": "B",
+      "Size": 103681
+    },
+    {
+      "Store": 36,
+      "Type": "A",
+      "Size": 39910
+    },
+    {
+      "Store": 37,
+      "Type": "C",
+      "Size": 39910
+    },
+    {
+      "Store": 38,
+      "Type": "C",
+      "Size": 39690
+    },
+    {
+      "Store": 39,
+      "Type": "A",
+      "Size": 184109
+    },
+    {
+      "Store": 40,
+      "Type": "A",
+      "Size": 155083
+    },
+    {
+      "Store": 41,
+      "Type": "A",
+      "Size": 196321
+    },
+    {
+      "Store": 42,
+      "Type": "C",
+      "Size": 39690
+    },
+    {
+      "Store": 43,
+      "Type": "C",
+      "Size": 41062
+    },
+    {
+      "Store": 44,
+      "Type": "C",
+      "Size": 39910
+    },
+    {
+      "Store": 45,
+      "Type": "B",
+      "Size": 118221
+    }
+  ],
+  "counts": {
+    "rows": 420212,
+    "series": 3323,
+    "forecast_rows": 122538
+  },
+  "features": [
+    "Store",
+    "Dept",
+    "IsHoliday",
+    "Temperature",
+    "Fuel_Price",
+    "CPI",
+    "Unemployment",
+    "Type",
+    "Size",
+    "week",
+    "month",
+    "lag51",
+    "lag52",
+    "lag53",
+    "lag52s",
+    "sd_mean",
+    "sd_median",
+    "recent_level",
+    "dept_week_factor",
+    "ref"
+  ],
+  "sklearn_version": "1.9.1",
+  "trained_at": "2026-12-08 20:35 UTC",
+  "trained_in_seconds": 81
+}
